@@ -1,0 +1,33 @@
+# API keys — never commit these
+API_key.env
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploads (if any are stored locally)
+uploads/
+
+keys_config.json
+resume_cache.json
+=1.0.0
+schedule_config.json
+last_jobs_cache.json
+.claude/settings.local.json

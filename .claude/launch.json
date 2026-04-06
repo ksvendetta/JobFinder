@@ -1,0 +1,14 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "jobs_app",
+      "runtimeExecutable": "C:\\Python313\\python.exe",
+      "runtimeArgs": [
+        "app.py"
+      ],
+      "cwd": "V:\\Github\\JobFinder",
+      "port": 5000
+    }
+  ]
+}
